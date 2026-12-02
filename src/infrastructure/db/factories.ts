@@ -2,7 +2,7 @@ import type { Appointment, ApplicationSettings, CommissionRule, EntityId, Patien
 
 export const newId = (): EntityId => crypto.randomUUID()
 const now = () => new Date().toISOString()
-export function createPatient(input: Pick<Patient, 'name' | 'phone'> & Partial<Pick<Patient, 'email' | 'status'>>): Patient { const timestamp = now(); return { id: newId(), name: input.name, phone: input.phone, ...(input.email ? { email: input.email } : {}), status: input.status ?? 'active', createdAt: timestamp, updatedAt: timestamp } }
+export function createPatient(input: Pick<Patient, 'name' | 'phone'> & Partial<Pick<Patient, 'email' | 'caseType' | 'status'>>): Patient { const timestamp = now(); return { id: newId(), name: input.name, phone: input.phone, ...(input.email ? { email: input.email } : {}), caseType: input.caseType ?? 'private', status: input.status ?? 'active', createdAt: timestamp, updatedAt: timestamp } }
 export function createAppointment(input: Omit<Appointment, 'id' | 'createdAt' | 'updatedAt'>): Appointment { const timestamp = now(); return { ...input, id: newId(), createdAt: timestamp, updatedAt: timestamp } }
 export function createRoom(input: Omit<Room, 'id'>): Room { return { ...input, id: newId() } }
 export function createPayment(input: Omit<Payment, 'id'>): Payment { return { ...input, id: newId() } }

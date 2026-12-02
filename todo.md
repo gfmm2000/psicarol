@@ -1,7 +1,7 @@
 Lista para melhoramentos de aplicação de qualidade do meu amorlindo
 - Dashboard:
     - Recebido este mês: dividir quanto é da InLuto e quanto é de casos privados, o mesmo para o por receber e adicionar um total (ou então ter só o total aqui e depois nos relatórios poder consultar coisas mais específicas)
-    - Carolina ALVES?????
+    - acrescentar campo para meter o nome. Esse é o nome que vai aparecer no canto superior direito
 - Utentes: 
     - Gostava que desse para ver quantas sessões já houve por utente. Por exemplo na página dos utentes ver quantas consultas houve por cada pessoa
     - Ser InLuto vs. Privado, para diferenciar % de retenção
